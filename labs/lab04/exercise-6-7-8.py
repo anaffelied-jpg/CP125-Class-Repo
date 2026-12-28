@@ -64,5 +64,9 @@ def find_personal_bests(race_times):
 
 # tests 1:
 print(find_personal_bests([60, 50, 55, 52]))  # [0,1]
+
+# test 2:
 print(find_personal_bests([60, 58, 59, 55, 55, 57]))  # [0,1,3]
+
+# test 3:
 print(find_personal_bests([50, 52, 54]))  # [0]
